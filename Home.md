@@ -14,10 +14,10 @@
 - forward pass
 - just-in-time
 - inference
-- mixed precision
+- 
 
 
 ## 한국어와 영어를 함께 표기하면 좋을 것 같은 단어들
 - 차원순서(dimensions ordering)
 - 다중 이미지 배치(multi-image batches)
-- 
+- 혼합 정밀도(mixed precision) // 혼합 정밀도라는 표현이 있는 줄 몰랐네요(홍규)
