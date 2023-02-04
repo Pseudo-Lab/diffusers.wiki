@@ -10,7 +10,7 @@
 - load
 - sliced attention
 - fine tuning
-- 라이선스, 라이센스
+- 라이선스 or 라이센스
 - forward pass
 - just-in-time
 - inference
