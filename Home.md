@@ -32,6 +32,7 @@
 - inference
 - push
 - custom
+- code snippet
 
 
 ## 한국어와 영어를 함께 표기하면 좋을 것 같은 단어들
