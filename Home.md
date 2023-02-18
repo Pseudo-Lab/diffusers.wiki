@@ -25,6 +25,7 @@
   - 성수: '반정밀도'라는 말이 있긴 해서 사용은 했습니다
 - load
 - sliced attention
+- memory-efficient attention
 - fine tuning: 미세 조정
 - 라이선스 or 라이센스
 - forward pass
