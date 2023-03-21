@@ -7,33 +7,44 @@
 - Diffusers
 - text-to-image
 
+- sliced attention
+- memory-efficient attention
+- tracing
+- forward pass
+- just-in-time
+- Channels Last (메모리 형식)
+
+
+
 ### 한글로 번역할 단어들
-- push
+- push: 푸시
 - step: 스텝
 - convolution: 컨볼루션
+- section: 섹션
+- fine tuning: 파인튜닝
+- licence: 라이선스
+- load: 불러오기
+- inference: 추론
+- inference time: 추론시간
+- custom: 커스텀
+- code snippet: 예시 코드...
+
+
 
 
 ### 한글과 영어 병기할 단어들
+- 문서에서 최초 한번은 영어 병기하고, 그 이후부터는 한글로만 표기
+
 - 차원순서(dimensions ordering)
 - 다중 이미지 배치(multi-image batches)
 - 혼합 정밀도(mixed precision) // 혼합 정밀도라는 표현이 있는 줄 몰랐네요(홍규)
+- 반정밀도(half precision)
+- attention: 어텐션
+
+
 
 ### 논의가 필요한 단어들
-- Channels Last: [메모리 세이빙을 위한 옵션](https://huggingface.co/docs/diffusers/optimization/fp16#using-channels-last-memory-format)같은데 어떻게 번역하면 좋을까요?
-- tracing
-- half precision
-  - 성수: '반정밀도'라는 말이 있긴 해서 사용은 했습니다
-- load
-- sliced attention
-- memory-efficient attention
-- fine tuning: 미세 조정
-- 라이선스 or 라이센스
-- forward pass
-- just-in-time
-- inference
-- push
-- custom
-- code snippet
 
 
-## 한국어와 영어를 함께 표기하면 좋을 것 같은 단어들
+
+
