@@ -29,7 +29,7 @@
 - custom: 커스텀
 - code snippet: 예시 코드...
 - submodule: 서브모듈
-
+- branch: 브랜치
 
 
 
