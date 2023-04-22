@@ -28,6 +28,7 @@
 - inference time: 추론시간
 - custom: 커스텀
 - code snippet: 예시 코드...
+- submodule: 서브모듈
 
 
 
