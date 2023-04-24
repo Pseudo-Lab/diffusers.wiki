@@ -30,6 +30,7 @@
 - code snippet: 예시 코드...
 - submodule: 서브모듈
 - branch: 브랜치
+- directory: 디렉토리
 
 
 
