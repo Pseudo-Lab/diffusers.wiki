@@ -32,6 +32,7 @@
 - branch: 브랜치
 - directory: 디렉토리
 - checkpoint: 체크포인트
+- resume: 재개
 
 
 
