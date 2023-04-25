@@ -33,6 +33,7 @@
 - directory: 디렉토리
 - checkpoint: 체크포인트
 - resume: 재개
+- gradient: 그래디언트
 
 
 
