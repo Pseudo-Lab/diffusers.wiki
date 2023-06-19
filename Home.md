@@ -35,6 +35,8 @@
 - checkpoint: 체크포인트
 - resume: 재개
 - gradient: 그래디언트
+- model: 모델
+- system: 시스템
 
 
 
