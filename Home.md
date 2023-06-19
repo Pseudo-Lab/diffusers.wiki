@@ -13,6 +13,7 @@
 - forward pass
 - just-in-time
 - Channels Last (메모리 형식)
+- diffusion
 
 
 
