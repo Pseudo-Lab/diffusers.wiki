@@ -37,6 +37,7 @@
 - gradient: 그래디언트
 - model: 모델
 - system: 시스템
+- lession: 단원
 
 
 
