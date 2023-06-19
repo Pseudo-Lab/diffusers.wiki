@@ -46,7 +46,6 @@
 
 
 ### 한글과 영어 병기할 단어들
-- 문서에서 최초 한번은 영어 병기하고, 그 이후부터는 한글로만 표기
 
 - 차원순서(dimensions ordering)
 - 다중 이미지 배치(multi-image batches)
@@ -54,7 +53,7 @@
 - 반정밀도(half precision)
 - attention: 어텐션
 - prior-preserving(사전 보존)
-
+- batch(배치)
 
 
 
