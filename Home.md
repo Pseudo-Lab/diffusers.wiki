@@ -14,6 +14,7 @@
 - just-in-time
 - Channels Last (메모리 형식)
 - diffusion
+- unconditional, conditional
 
 
 
@@ -38,6 +39,7 @@
 - model: 모델
 - system: 시스템
 - lession: 단원
+- reproducibility: 재현성
 
 
 
@@ -50,6 +52,7 @@
 - 반정밀도(half precision)
 - attention: 어텐션
 - prior-preserving(사전 보존)
+
 
 
 
