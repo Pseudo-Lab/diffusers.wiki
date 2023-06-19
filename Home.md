@@ -16,6 +16,7 @@
 - diffusion
 - unconditional, conditional
 - toolbox
+- shape
 
 
 
