@@ -18,6 +18,8 @@
 - toolbox
 - shape
 - optimizer
+- textual-inversion
+- LoRA
 
 
 
