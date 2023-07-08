@@ -6,7 +6,6 @@
 - Hugging Face
 - Diffusers
 - text-to-image
-
 - sliced attention
 - memory-efficient attention
 - tracing
@@ -48,6 +47,7 @@
 - prompt: 프롬프트
 - pre-train: 사전학습
 - instance: 인스턴스
+- inpainting: 인페인팅
 
 
 ### 한글과 영어 병기할 단어들
