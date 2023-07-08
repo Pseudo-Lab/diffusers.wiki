@@ -46,6 +46,7 @@
 - lession: 단원
 - reproducibility: 재현성
 - prompt: 프롬프트
+- pre-train: 사전학습
 
 
 ### 한글과 영어 병기할 단어들
