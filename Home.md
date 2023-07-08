@@ -48,6 +48,7 @@
 - pre-train: 사전학습
 - instance: 인스턴스
 - inpainting: 인페인팅
+- denoise: 디노이즈
 
 
 ### 한글과 영어 병기할 단어들
