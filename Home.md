@@ -45,7 +45,7 @@
 - system: 시스템
 - lession: 단원
 - reproducibility: 재현성
-
+- prompt: 프롬프트
 
 
 ### 한글과 영어 병기할 단어들
