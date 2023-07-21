@@ -60,11 +60,12 @@
 - attention: 어텐션
 - prior-preserving(사전 보존)
 - batch(배치)
+- 종속성(dependency)
 
 
 
 ### 논의가 필요한 단어들
-- dependency
+
 
 
 
