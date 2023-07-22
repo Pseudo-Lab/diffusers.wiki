@@ -3,6 +3,7 @@
 ## 단어 정리
 
 ### 영어 그대로 사용할 단어들
+- (특정 용어를 가리키는) 대문자로 시작하는 글자들
 - Hugging Face
 - Diffusers
 - text-to-image
@@ -19,6 +20,8 @@
 - optimizer
 - textual-inversion
 - LoRA
+- PyTorch
+- ToMe, Token Merging
 
 
 
