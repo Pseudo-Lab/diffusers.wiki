@@ -53,6 +53,7 @@
 - inpainting: 인페인팅
 - denoise: 디노이즈
 - repository: 리포지토리
+- Python: 파이썬
 
 
 ### 한글과 영어 병기할 단어들
