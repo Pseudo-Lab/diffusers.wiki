@@ -23,6 +23,7 @@
 - PyTorch
 - ToMe, Token Merging
 - Python
+- snapshot
 
 
 
